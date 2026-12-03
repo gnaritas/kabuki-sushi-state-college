@@ -152,7 +152,7 @@ h2 { font-family: var(--display); font-weight: 400; font-size: clamp(1.6rem, 3.4
 /* rules / list band on light pages */
 .rulelist { padding: 0; margin: 0; list-style: none; max-width: 66ch; }
 .rulelist li { padding: 0 0 0 30px; margin: 0 0 16px; position: relative; color: var(--ink-soft); }
-.rulelist li::before { content: "\2751"; position: absolute; left: 0; top: 0; color: var(--crimson); font-size: 15px; line-height: 1.7; }
+.rulelist li::before { content: "\2751"; position: absolute; left: 0; top: 6px; color: var(--crimson); font-size: 15px; line-height: 1; }
 .rulelist strong { color: #171d26; }
 
 /* page hero (content pages) */
