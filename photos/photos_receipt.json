@@ -1,0 +1,55 @@
+{
+ "slug": "kabuki-sushi-state-college",
+ "biz": "Kabuki Sushi",
+ "detail_name": "KABUKI JAPANESE SUSHI AYCE",
+ "matched_name": "KABUKI JAPANESE SUSHI AYCE",
+ "matched_addr": "244 W College Ave, State College, PA 16801",
+ "fid": "0x89cea9522f175ef3:0xd3f4a0e7ec35455f",
+ "source": "google-maps-listing",
+ "harvested": "2026-12-04T01:30:18-0800",
+ "count": 5,
+ "photos": [
+  {
+   "file": "photo-1.jpg",
+   "url": "https://lh3.googleusercontent.com/grass-cs/AABkmLcJBx6moFe2jVA_ovv7SU--hywp6qLhtx3-wZQ_Ms28uRMHOVic3N1EcfXhQA1f997qZ-xQ0TrNr-JgwufPsRzZuvKHIpvIFfPoIH612FU1vDY7ng9tW4Cj6peJ8HUiYobRkbL-gqOdQAL6=w900-h675-p-k-no",
+   "bytes": 105055,
+   "w": 900,
+   "h": 675,
+   "sha256": "8d65e1150b173e41"
+  },
+  {
+   "file": "photo-2.jpg",
+   "url": "https://lh3.googleusercontent.com/grass-cs/AABkmLf193YTVv7sYiEq6FHAthkKp9e9CF-X0uB1SZlFUZ4cGVTmxWjVYL_mu9HVUe3lWqHyvbjFdxknzXJblh6pmh2SLdkHI1k5TshKMNgQoV-fJT__8zmvmTZaS7_UxQWa2I_-BY-iAfrfrzc=w900-h675-p-k-no",
+   "bytes": 53372,
+   "w": 900,
+   "h": 675,
+   "sha256": "96b48c4c1f148e1a"
+  },
+  {
+   "file": "photo-4.jpg",
+   "url": "https://lh3.googleusercontent.com/grass-cs/AABkmLdTVOpo7aB8XzyvZFUVnZwkksX68ZiB6zDiMZxrgD21_Y8bgO5J2dTfSCUDsOR6GS6RKyB0CQcsYNuc5-xyDfZaJ8HBA3Akf2PhZeNsSvNFpH9HrlDTr5wmSOqwOOxHl1fwg-__XJtFRUyt=w900-h675-p-k-no",
+   "bytes": 142675,
+   "w": 900,
+   "h": 675,
+   "sha256": "c0317a34769211a5"
+  },
+  {
+   "file": "photo-5.jpg",
+   "url": "https://lh3.googleusercontent.com/grass-cs/AABkmLdmWm9b671fzF28TNmei-_mI_aARw_bxOFw9FM-hqpoM0XKZ4ergDA3XGRz4iU7msN1A7EulFHlbPw8V8RvCv3OO9bJ_q_4biytOAwbulXLFzjdkA1YslZOGMFMPXIcibP5Ya4P2KbJIkav=w900-h675-p-k-no",
+   "bytes": 67647,
+   "w": 900,
+   "h": 675,
+   "sha256": "4a4a3125cbd61d5a"
+  },
+  {
+   "file": "photo-3.jpg",
+   "url": "https://lh3.googleusercontent.com/grass-cs/AABkmLc9aay4y3dwBSFjTblmP2kZyqe2DjkjkFMUl5lbV307nrvOPTjHMjoq5GSdqDN_ftjd-AO52IMZaTl35N7u-KWtdC01EQDlZvatEe94m76gk8N5dIkueVGX1qXd1Fm0w0DsABESkINH8Ah8=w900-h675-p-k-no",
+   "bytes": 100853,
+   "w": 640,
+   "h": 480,
+   "sha256": "099dde738d7409a0"
+  }
+ ],
+ "photos_available_on_listing": 10,
+ "receipt_note": "per-photo source URLs added (harvester docstring schema); bytes/sha refreshed post-recompress; ship order = first 4"
+}
